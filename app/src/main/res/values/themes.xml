@@ -1,17 +1,9 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Tema fixo no modo claro: as cores do app foram pensadas para fundo claro. -->
-    <style name="Theme.ReceitaFacil" parent="Theme.MaterialComponents.Light.DarkActionBar">
-        <!-- Primary brand color. -->
-        <item name="colorPrimary">@color/primaryColor</item>
-        <item name="colorPrimaryVariant">@color/primaryDarkColor</item>
-        <item name="colorOnPrimary">@color/white</item>
-
-        <!-- Secondary brand color. -->
-        <item name="colorSecondary">@color/secondaryColor</item>
-        <item name="colorSecondaryVariant">@color/secondaryColor</item>
-        <item name="colorOnSecondary">@color/black</item>
-
-        <!-- Status bar color. -->
-        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+<resources>
+    <!--
+        Tema só da janela (fundo e barras do sistema enquanto o app abre).
+        As cores das telas ficam no tema Compose: ui/theme/Tema.kt
+    -->
+    <style name="Theme.ReceitaFacil" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/backgroundColor</item>
     </style>
 </resources>

@@ -1,22 +1,41 @@
 <resources>
     <string name="app_name">Receita Fácil</string>
 
-    <!-- Tela principal -->
+    <!-- Tela de lista -->
     <string name="filtro_todas">Todas</string>
-    <string name="filtro_favoritas">Favoritas</string>
-    <string name="msg_sem_favoritas">Não há receitas favoritas</string>
+    <string name="hint_busca">Buscar receita</string>
+    <string name="msg_nenhuma_receita">Nenhuma receita encontrada</string>
+    <string name="acao_recarregar">Recarregar receitas</string>
+    <string name="acao_simular_erro">Simular erro de carregamento</string>
+
+    <!-- Tela de favoritas -->
+    <string name="titulo_favoritas">Favoritas</string>
+    <string name="msg_sem_favoritas">Você ainda não tem receitas favoritas.\nToque na ★ de uma receita para salvá-la aqui.</string>
 
     <!-- Detalhe -->
     <string name="titulo_ingredientes">Ingredientes</string>
     <string name="titulo_modo_preparo">Modo de Preparo</string>
     <string name="titulo_observacao">Observação</string>
+    <string name="rendimento_porcoes">Rende %1$d porções</string>
+    <string name="rendimento_nao_informado">Rendimento não informado</string>
+    <string name="sem_foto">Sem foto</string>
 
     <!-- Formato: Categoria • X min -->
     <string name="detalhes_basicos">%1$s • %2$d min</string>
 
+    <!-- Estados -->
+    <string name="msg_carregando">Carregando receitas…</string>
+    <string name="acao_tentar_novamente">Tentar novamente</string>
+    <string name="erro_carregar_receitas">Não foi possível carregar as receitas.</string>
+    <string name="erro_dados_invalidos">Os dados das receitas estão em um formato inválido.</string>
+    <string name="erro_receita_nao_encontrada">Receita não encontrada.</string>
+
     <!-- Acessibilidade -->
     <string name="desc_imagem_receita">Foto da receita</string>
     <string name="desc_favoritar">Favoritar receita</string>
+    <string name="desc_desfavoritar">Remover dos favoritos</string>
+    <string name="desc_voltar">Voltar</string>
+    <string name="desc_mais_opcoes">Mais opções</string>
 
     <!-- Feedback de favorito -->
     <string name="msg_favorito_adicionado">"%1$s" adicionada aos favoritos</string>

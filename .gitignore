@@ -13,3 +13,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Arquivos locais com segredos (nunca versionar)
+secrets.properties
+*.env
+.env
